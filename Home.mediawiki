@@ -1,0 +1,16 @@
+== G-OS ==
+Is a simple OS that is Work In Progress but sadly it has '''LOTS''' of issues and I can't fix them and very weird bugs with '''VS CODE''' and '''Github''' syncing issues.
+
+=== G-OS Running ===
+The main runner is [[https://www.qemu.org|QEMU]] in the run.sh
+and to run it's <code>./run.sh</code><br>
+This is a support table for the main virtual machine runners:
+{|
+! Software !! Is compatible !! Rating
+|-
+| [[https://www.qemu.org|QEMU]] || True || 10
+|-
+| VMWare || False || 0
+|-
+| Virtual Box || False || 0
+|}
